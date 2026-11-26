@@ -7,14 +7,17 @@ Dataset: https://zenodo.org/records/22894730
 
 ```
 @ARTICLE{11673316,
+
   author={Li, Zhichao and Glover, Arren and Natale, Lorenzo and Bartolozzi, Chiara},
   journal={IEEE Transactions on Pattern Analysis and Machine Intelligence}, 
-  title={Event-based Optical Flow Using Spatio-temporal Registration}, 
+  title={Event-Based Optical Flow Using Spatio-Temporal Registration}, 
   year={2026},
-  volume={},
-  number={},
-  pages={1-16},
+  volume={48},
+  number={12},
+  pages={17122-17137},
+  keywords={Optical flow;Algorithms;Timing;Cameras;Real-time systems;Fluid flow;Event detection;Estimation;Accuracy;Vectors;Event camera;optical flow;spatio-temporal registration;real-time},
   doi={10.1109/TPAMI.2026.3729469}}
+
 
 ```
 
